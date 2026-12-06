@@ -5,7 +5,763 @@
     <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/</link>
     <description>PkgWatch statically analyses newly published npm and PyPI packages and lists the ones that look suspicious. Entries are leads for human review, not verdicts.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:53:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:19:49 GMT</lastBuildDate>
+    <item>
+      <title>[LOW 29] suspicious pypi package: xinops 2.0.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/xinops/2.0.1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/xinops/2.0.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>typosquat</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 29/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Name is 1 edit(s) from popular package 'einops' (one character substituted).&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/xinops/2.0.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fxinops%402.0.1&amp;amp;package=pypi%2Fxinops%402.0.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 32] suspicious pypi package: swerepo 0.2.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/swerepo/0.2.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/swerepo/0.2.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>new-publisher-similar-name</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'scmrepo'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'scmrepo' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/swerepo/0.2.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fswerepo%400.2.0&amp;amp;package=pypi%2Fswerepo%400.2.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 30] suspicious pypi package: signalwire-sdk 3.18.2.dev168</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/signalwire-sdk/3.18.2.dev168</link>
+      <guid isPermaLink="false">pkgwatch:pypi/signalwire-sdk/3.18.2.dev168</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>suspicious-endpoint</category>
+      <description>&lt;p&gt;Risk score 30/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hardcoded ngrok tunnel in package code.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/signalwire-sdk/3.18.2.dev168/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fsignalwire-sdk%403.18.2.dev168&amp;amp;package=pypi%2Fsignalwire-sdk%403.18.2.dev168"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 30] suspicious pypi package: signalwire-sdk 3.18.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/signalwire-sdk/3.18.2</link>
+      <guid isPermaLink="false">pkgwatch:pypi/signalwire-sdk/3.18.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>suspicious-endpoint</category>
+      <description>&lt;p&gt;Risk score 30/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hardcoded ngrok tunnel in package code.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/signalwire-sdk/3.18.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fsignalwire-sdk%403.18.2&amp;amp;package=pypi%2Fsignalwire-sdk%403.18.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 30] suspicious pypi package: signalwire-sdk 3.18.1.dev167</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/signalwire-sdk/3.18.1.dev167</link>
+      <guid isPermaLink="false">pkgwatch:pypi/signalwire-sdk/3.18.1.dev167</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>suspicious-endpoint</category>
+      <description>&lt;p&gt;Risk score 30/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hardcoded ngrok tunnel in package code.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/signalwire-sdk/3.18.1.dev167/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fsignalwire-sdk%403.18.1.dev167&amp;amp;package=pypi%2Fsignalwire-sdk%403.18.1.dev167"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 30] suspicious pypi package: signalwire-sdk 3.18.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/signalwire-sdk/3.18.1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/signalwire-sdk/3.18.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>suspicious-endpoint</category>
+      <description>&lt;p&gt;Risk score 30/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hardcoded ngrok tunnel in package code.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/signalwire-sdk/3.18.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fsignalwire-sdk%403.18.1&amp;amp;package=pypi%2Fsignalwire-sdk%403.18.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious pypi package: sibyl-core 1.5.5</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/sibyl-core/1.5.5</link>
+      <guid isPermaLink="false">pkgwatch:pypi/sibyl-core/1.5.5</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/sibyl-core/1.5.5/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fsibyl-core%401.5.5&amp;amp;package=pypi%2Fsibyl-core%401.5.5"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious pypi package: rite 0.3.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/rite/0.3.1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/rite/0.3.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>suspicious-endpoint</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;URL with a raw IP address instead of a hostname.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/rite/0.3.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Frite%400.3.1&amp;amp;package=pypi%2Frite%400.3.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 34] suspicious pypi package: remoterf 2.13.30</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/remoterf/2.13.30</link>
+      <guid isPermaLink="false">pkgwatch:pypi/remoterf/2.13.30</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>python-install-code</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 34/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A .pth file contains an executable import line that runs on every Python start-up.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/remoterf/2.13.30/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fremoterf%402.13.30&amp;amp;package=pypi%2Fremoterf%402.13.30"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 42] suspicious pypi package: qisdebug 1.5.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/qisdebug/1.5.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/qisdebug/1.5.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>python-install-code</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 42/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A .pth file contains an executable import line that runs on every Python start-up.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'aiodebug' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/qisdebug/1.5.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fqisdebug%401.5.0&amp;amp;package=pypi%2Fqisdebug%401.5.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 55] suspicious pypi package: pymssql 2.4.7</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/pymssql/2.4.7</link>
+      <guid isPermaLink="false">pkgwatch:pypi/pymssql/2.4.7</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>exfiltration</category>
+      <category>python-install-code</category>
+      <description>&lt;p&gt;Risk score 55/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code serialises the whole process environment in a file that makes network calls.&lt;/li&gt;&lt;li&gt;setup.py subprocess.getoutput() starts a process at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/pymssql/2.4.7/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpymssql%402.4.7&amp;amp;package=pypi%2Fpymssql%402.4.7"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 32] suspicious pypi package: proleak 0.3.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/proleak/0.3.2</link>
+      <guid isPermaLink="false">pkgwatch:pypi/proleak/0.3.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>new-publisher-similar-name</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'pyleak'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'pyleak' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/proleak/0.3.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fproleak%400.3.2&amp;amp;package=pypi%2Fproleak%400.3.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious pypi package: probe-research 0.782.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/probe-research/0.782.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/probe-research/0.782.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/probe-research/0.782.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fprobe-research%400.782.0&amp;amp;package=pypi%2Fprobe-research%400.782.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious pypi package: probe-research 0.781.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/probe-research/0.781.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/probe-research/0.781.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/probe-research/0.781.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fprobe-research%400.781.0&amp;amp;package=pypi%2Fprobe-research%400.781.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious pypi package: pretorin 0.30.21</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/pretorin/0.30.21</link>
+      <guid isPermaLink="false">pkgwatch:pypi/pretorin/0.30.21</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/pretorin/0.30.21/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpretorin%400.30.21&amp;amp;package=pypi%2Fpretorin%400.30.21"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 25] suspicious pypi package: polylint 0.37.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/polylint/0.37.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/polylint/0.37.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Name is 1 edit(s) from popular package 'polyline' (one character substituted).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/polylint/0.37.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpolylint%400.37.0&amp;amp;package=pypi%2Fpolylint%400.37.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious pypi package: pinsync 0.1.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/pinsync/0.1.2</link>
+      <guid isPermaLink="false">pkgwatch:pypi/pinsync/0.1.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/pinsync/0.1.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpinsync%400.1.2&amp;amp;package=pypi%2Fpinsync%400.1.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious pypi package: pigeon-home-runner 4.0.43.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/pigeon-home-runner/4.0.43.2</link>
+      <guid isPermaLink="false">pkgwatch:pypi/pigeon-home-runner/4.0.43.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/pigeon-home-runner/4.0.43.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpigeon-home-runner%404.0.43.2&amp;amp;package=pypi%2Fpigeon-home-runner%404.0.43.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 44] suspicious pypi package: pg-language-integrated 0.9.0rc22</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/pg-language-integrated/0.9.0rc22</link>
+      <guid isPermaLink="false">pkgwatch:pypi/pg-language-integrated/0.9.0rc22</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>exfiltration</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 44/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/pg-language-integrated/0.9.0rc22/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpg-language-integrated%400.9.0rc22&amp;amp;package=pypi%2Fpg-language-integrated%400.9.0rc22"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 42] suspicious pypi package: pentool 0.6.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/pentool/0.6.1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/pentool/0.6.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>suspicious-endpoint</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 42/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hardcoded out-of-band interaction host in package code.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'patool' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/pentool/0.6.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpentool%400.6.1&amp;amp;package=pypi%2Fpentool%400.6.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 45] suspicious pypi package: patchsight 0.10.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/patchsight/0.10.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/patchsight/0.10.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>typosquat</category>
+      <category>new-publisher-similar-name</category>
+      <description>&lt;p&gt;Risk score 45/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Name is 1 edit(s) from popular package 'patchright' (one character substituted).&lt;/li&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'patchright'.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/patchsight/0.10.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpatchsight%400.10.0&amp;amp;package=pypi%2Fpatchsight%400.10.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 15] suspicious pypi package: passagemath-pari 10.8.16rc0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/passagemath-pari/10.8.16rc0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/passagemath-pari/10.8.16rc0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>python-install-code</category>
+      <description>&lt;p&gt;Risk score 15/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py class sage_install overrides the 'distutils.command.install.install' command at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/passagemath-pari/10.8.16rc0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpassagemath-pari%4010.8.16rc0&amp;amp;package=pypi%2Fpassagemath-pari%4010.8.16rc0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 32] suspicious pypi package: paceapi 0.1.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/paceapi/0.1.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/paceapi/0.1.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>new-publisher-similar-name</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'pyeapi'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'pyeapi' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/paceapi/0.1.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fpaceapi%400.1.0&amp;amp;package=pypi%2Fpaceapi%400.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 32] suspicious pypi package: oxap-sdk 0.2.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/oxap-sdk/0.2.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/oxap-sdk/0.2.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>new-publisher-similar-name</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'xai-sdk'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'xai-sdk' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/oxap-sdk/0.2.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Foxap-sdk%400.2.0&amp;amp;package=pypi%2Foxap-sdk%400.2.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 45] suspicious pypi package: openrag 0.8.2.dev16</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/openrag/0.8.2.dev16</link>
+      <guid isPermaLink="false">pkgwatch:pypi/openrag/0.8.2.dev16</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>typosquat</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 45/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'openai' (two edits apart).&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/openrag/0.8.2.dev16/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fopenrag%400.8.2.dev16&amp;amp;package=pypi%2Fopenrag%400.8.2.dev16"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 44] suspicious pypi package: ohos-devloop 0.7.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/ohos-devloop/0.7.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/ohos-devloop/0.7.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>exfiltration</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 44/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/ohos-devloop/0.7.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fohos-devloop%400.7.0&amp;amp;package=pypi%2Fohos-devloop%400.7.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious pypi package: ogm-platform 1.11.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/ogm-platform/1.11.1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/ogm-platform/1.11.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/ogm-platform/1.11.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fogm-platform%401.11.1&amp;amp;package=pypi%2Fogm-platform%401.11.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious pypi package: octavo-kit 0.7.4</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/octavo-kit/0.7.4</link>
+      <guid isPermaLink="false">pkgwatch:pypi/octavo-kit/0.7.4</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/octavo-kit/0.7.4/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Foctavo-kit%400.7.4&amp;amp;package=pypi%2Foctavo-kit%400.7.4"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 32] suspicious pypi package: numtag 1.16.1a1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/numtag/1.16.1a1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/numtag/1.16.1a1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>new-publisher-similar-name</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'numbagg'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'numbagg' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/numtag/1.16.1a1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fnumtag%401.16.1a1&amp;amp;package=pypi%2Fnumtag%401.16.1a1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 32] suspicious pypi package: numtag 1.16.0a1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/numtag/1.16.0a1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/numtag/1.16.0a1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>new-publisher-similar-name</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'numbagg'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'numbagg' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/numtag/1.16.0a1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fnumtag%401.16.0a1&amp;amp;package=pypi%2Fnumtag%401.16.0a1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious pypi package: notemanager 0.7.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/notemanager/0.7.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/notemanager/0.7.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains. (in 2 files)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/notemanager/0.7.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fnotemanager%400.7.0&amp;amp;package=pypi%2Fnotemanager%400.7.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 24] suspicious pypi package: nominal-api-protos 0.1570.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/nominal-api-protos/0.1570.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/nominal-api-protos/0.1570.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>sparse-metadata</category>
+      <category>obfuscation</category>
+      <description>&lt;p&gt;Risk score 24/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Missing or placeholder description, README, repository URL.&lt;/li&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character). (in 2 files)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/nominal-api-protos/0.1570.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fnominal-api-protos%400.1570.0&amp;amp;package=pypi%2Fnominal-api-protos%400.1570.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 67] suspicious pypi package: mibo 0.4.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/mibo/0.4.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/mibo/0.4.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>new-publisher-similar-name</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 67/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'mido'.&lt;/li&gt;&lt;li&gt;Name is 1 edit(s) from popular package 'mido' (one character substituted).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/mibo/0.4.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fmibo%400.4.0&amp;amp;package=pypi%2Fmibo%400.4.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 40] suspicious pypi package: kevward 0.28.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/kevward/0.28.1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/kevward/0.28.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>exfiltration</category>
+      <description>&lt;p&gt;Risk score 40/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/kevward/0.28.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fkevward%400.28.1&amp;amp;package=pypi%2Fkevward%400.28.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 39] suspicious pypi package: jarvis-agent 2.6.7</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/jarvis-agent/2.6.7</link>
+      <guid isPermaLink="false">pkgwatch:pypi/jarvis-agent/2.6.7</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 39/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/jarvis-agent/2.6.7/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fjarvis-agent%402.6.7&amp;amp;package=pypi%2Fjarvis-agent%402.6.7"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious pypi package: isnady 0.8.10</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/isnady/0.8.10</link>
+      <guid isPermaLink="false">pkgwatch:pypi/isnady/0.8.10</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/isnady/0.8.10/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fisnady%400.8.10&amp;amp;package=pypi%2Fisnady%400.8.10"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 36] suspicious pypi package: govrule 1.34.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/govrule/1.34.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/govrule/1.34.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>new-publisher-similar-name</category>
+      <category>typosquat</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 36/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'gotrue'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'gotrue' (two edits apart).&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/govrule/1.34.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fgovrule%401.34.0&amp;amp;package=pypi%2Fgovrule%401.34.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious pypi package: git-orchard 1.7.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/git-orchard/1.7.1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/git-orchard/1.7.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/git-orchard/1.7.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fgit-orchard%401.7.1&amp;amp;package=pypi%2Fgit-orchard%401.7.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious pypi package: fourier-samples 0.2.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/fourier-samples/0.2.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/fourier-samples/0.2.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/fourier-samples/0.2.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Ffourier-samples%400.2.0&amp;amp;package=pypi%2Ffourier-samples%400.2.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 39] suspicious pypi package: euron-code 1.12.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/euron-code/1.12.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/euron-code/1.12.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 39/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/euron-code/1.12.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Feuron-code%401.12.0&amp;amp;package=pypi%2Feuron-code%401.12.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious pypi package: ethernity-cloud-sdk-py 2.0.0b2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/ethernity-cloud-sdk-py/2.0.0b2</link>
+      <guid isPermaLink="false">pkgwatch:pypi/ethernity-cloud-sdk-py/2.0.0b2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/ethernity-cloud-sdk-py/2.0.0b2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fethernity-cloud-sdk-py%402.0.0b2&amp;amp;package=pypi%2Fethernity-cloud-sdk-py%402.0.0b2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious pypi package: ethernity-cloud-sdk-py 1.9.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/ethernity-cloud-sdk-py/1.9.2</link>
+      <guid isPermaLink="false">pkgwatch:pypi/ethernity-cloud-sdk-py/1.9.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/ethernity-cloud-sdk-py/1.9.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fethernity-cloud-sdk-py%401.9.2&amp;amp;package=pypi%2Fethernity-cloud-sdk-py%401.9.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious pypi package: ebook2audiobook 26.12.6</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/ebook2audiobook/26.12.6</link>
+      <guid isPermaLink="false">pkgwatch:pypi/ebook2audiobook/26.12.6</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/ebook2audiobook/26.12.6/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Febook2audiobook%4026.12.6&amp;amp;package=pypi%2Febook2audiobook%4026.12.6"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 49] suspicious pypi package: diffmax 0.2.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/diffmax/0.2.1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/diffmax/0.2.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>typosquat</category>
+      <category>new-publisher-similar-name</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 49/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Name is 1 edit(s) from popular package 'diffrax' (one character substituted).&lt;/li&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'diffrax'.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/diffmax/0.2.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fdiffmax%400.2.1&amp;amp;package=pypi%2Fdiffmax%400.2.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 40] suspicious pypi package: deus-witness 0.2.105</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/deus-witness/0.2.105</link>
+      <guid isPermaLink="false">pkgwatch:pypi/deus-witness/0.2.105</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>exfiltration</category>
+      <description>&lt;p&gt;Risk score 40/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/deus-witness/0.2.105/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fdeus-witness%400.2.105&amp;amp;package=pypi%2Fdeus-witness%400.2.105"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious pypi package: crabagent 0.20.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/crabagent/0.20.1</link>
+      <guid isPermaLink="false">pkgwatch:pypi/crabagent/0.20.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/crabagent/0.20.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fcrabagent%400.20.1&amp;amp;package=pypi%2Fcrabagent%400.20.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 49] suspicious pypi package: cosmosforge 0.7.36</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/cosmosforge/0.7.36</link>
+      <guid isPermaLink="false">pkgwatch:pypi/cosmosforge/0.7.36</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 49/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code decodes or unpacks a hidden payload and executes it. (in 2 files)&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/cosmosforge/0.7.36/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fcosmosforge%400.7.36&amp;amp;package=pypi%2Fcosmosforge%400.7.36"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 25] suspicious pypi package: chromedriver-binary 161.0.8200.0.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/chromedriver-binary/161.0.8200.0.0</link>
+      <guid isPermaLink="false">pkgwatch:pypi/chromedriver-binary/161.0.8200.0.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>python-install-code</category>
+      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py urllib2.urlopen() opens a network connection at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/chromedriver-binary/161.0.8200.0.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fchromedriver-binary%40161.0.8200.0.0&amp;amp;package=pypi%2Fchromedriver-binary%40161.0.8200.0.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 30] suspicious pypi package: amd-gaia 0.27.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/amd-gaia/0.27.2</link>
+      <guid isPermaLink="false">pkgwatch:pypi/amd-gaia/0.27.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>suspicious-endpoint</category>
+      <description>&lt;p&gt;Risk score 30/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hardcoded ngrok tunnel in package code.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/amd-gaia/0.27.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Famd-gaia%400.27.2&amp;amp;package=pypi%2Famd-gaia%400.27.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HIGH 70] suspicious pypi package: ai-guardian 1.25.0.dev3</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/ai-guardian/1.25.0.dev3</link>
+      <guid isPermaLink="false">pkgwatch:pypi/ai-guardian/1.25.0.dev3</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>exfiltration</category>
+      <category>exfiltration</category>
+      <description>&lt;p&gt;Risk score 70/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Code serialises the whole process environment in a file that makes network calls.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/ai-guardian/1.25.0.dev3/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fai-guardian%401.25.0.dev3&amp;amp;package=pypi%2Fai-guardian%401.25.0.dev3"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 16] suspicious pypi package: agentkai 0.6.52</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/agentkai/0.6.52</link>
+      <guid isPermaLink="false">pkgwatch:pypi/agentkai/0.6.52</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>typosquat</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 16/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'agentmail' (two edits apart).&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/agentkai/0.6.52/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fagentkai%400.6.52&amp;amp;package=pypi%2Fagentkai%400.6.52"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 50] suspicious pypi package: TA-Lib 0.8.4</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/TA-Lib/0.8.4</link>
+      <guid isPermaLink="false">pkgwatch:pypi/TA-Lib/0.8.4</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>python-install-code</category>
+      <category>python-install-code</category>
+      <description>&lt;p&gt;Risk score 50/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py urllib.request.urlretrieve() opens a network connection at install time.&lt;/li&gt;&lt;li&gt;setup.py subprocess.check_call() starts a process at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/TA-Lib/0.8.4/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2FTA-Lib%400.8.4&amp;amp;package=pypi%2FTA-Lib%400.8.4"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious pypi package: 100xprompt 0.1.181</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/100xprompt/0.1.181</link>
+      <guid isPermaLink="false">pkgwatch:pypi/100xprompt/0.1.181</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/100xprompt/0.1.181/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2F100xprompt%400.1.181&amp;amp;package=pypi%2F100xprompt%400.1.181"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 16] suspicious npm package: validate5 1.0.11</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/validate5/1.0.11</link>
+      <guid isPermaLink="false">pkgwatch:npm/validate5/1.0.11</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <category>typosquat</category>
+      <description>&lt;p&gt;Risk score 16/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Minified or single-line code inside an otherwise tiny package.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'validator' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/validate5/v/1.0.11"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fvalidate5%401.0.11&amp;amp;package=npm%2Fvalidate5%401.0.11"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 24] suspicious npm package: sd-lab 0.1.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/sd-lab/0.1.0</link>
+      <guid isPermaLink="false">pkgwatch:npm/sd-lab/0.1.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 24/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/sd-lab/v/0.1.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fsd-lab%400.1.0&amp;amp;package=npm%2Fsd-lab%400.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 40] suspicious npm package: rolebox 2.6.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/rolebox/2.6.0</link>
+      <guid isPermaLink="false">pkgwatch:npm/rolebox/2.6.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <description>&lt;p&gt;Risk score 40/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a shell, downloader or inline code at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/rolebox/v/2.6.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Frolebox%402.6.0&amp;amp;package=npm%2Frolebox%402.6.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious npm package: reichman-courses-connector 1.7.3</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/reichman-courses-connector/1.7.3</link>
+      <guid isPermaLink="false">pkgwatch:npm/reichman-courses-connector/1.7.3</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/reichman-courses-connector/v/1.7.3"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Freichman-courses-connector%401.7.3&amp;amp;package=npm%2Freichman-courses-connector%401.7.3"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 39] suspicious npm package: peerpacket 1.23.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/peerpacket/1.23.1</link>
+      <guid isPermaLink="false">pkgwatch:npm/peerpacket/1.23.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 39/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/peerpacket/v/1.23.1"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fpeerpacket%401.23.1&amp;amp;package=npm%2Fpeerpacket%401.23.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 33] suspicious npm package: meteor 3.4.5</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/meteor/3.4.5</link>
+      <guid isPermaLink="false">pkgwatch:npm/meteor/3.4.5</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 33/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'install' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder README, repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/meteor/v/3.4.5"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fmeteor%403.4.5&amp;amp;package=npm%2Fmeteor%403.4.5"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 29] suspicious npm package: mafit 5.0.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/mafit/5.0.2</link>
+      <guid isPermaLink="false">pkgwatch:npm/mafit/5.0.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 29/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/mafit/v/5.0.2"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fmafit%405.0.2&amp;amp;package=npm%2Fmafit%405.0.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 39] suspicious npm package: ghostsuite 0.1.9</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/ghostsuite/0.1.9</link>
+      <guid isPermaLink="false">pkgwatch:npm/ghostsuite/0.1.9</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 39/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/ghostsuite/v/0.1.9"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fghostsuite%400.1.9&amp;amp;package=npm%2Fghostsuite%400.1.9"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious npm package: forwardemail 1.2.4</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/forwardemail/1.2.4</link>
+      <guid isPermaLink="false">pkgwatch:npm/forwardemail/1.2.4</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/forwardemail/v/1.2.4"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fforwardemail%401.2.4&amp;amp;package=npm%2Fforwardemail%401.2.4"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 25] suspicious npm package: cmd_op 1.3.4</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/cmd_op/1.3.4</link>
+      <guid isPermaLink="false">pkgwatch:npm/cmd_op/1.3.4</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/cmd_op/v/1.3.4"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fcmd_op%401.3.4&amp;amp;package=npm%2Fcmd_op%401.3.4"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 39] suspicious npm package: baychat 0.58.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/baychat/0.58.0</link>
+      <guid isPermaLink="false">pkgwatch:npm/baychat/0.58.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 39/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/baychat/v/0.58.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fbaychat%400.58.0&amp;amp;package=npm%2Fbaychat%400.58.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HIGH 70] suspicious npm package: agentverify 2.1.6</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/agentverify/2.1.6</link>
+      <guid isPermaLink="false">pkgwatch:npm/agentverify/2.1.6</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>exfiltration</category>
+      <category>exfiltration</category>
+      <description>&lt;p&gt;Risk score 70/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Code serialises the whole process environment in a file that makes network calls.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/agentverify/v/2.1.6"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fagentverify%402.1.6&amp;amp;package=npm%2Fagentverify%402.1.6"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious npm package: @webwriter/chart 2.2.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@webwriter/chart/2.2.1</link>
+      <guid isPermaLink="false">pkgwatch:npm/@webwriter/chart/2.2.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@webwriter/chart/v/2.2.1"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40webwriter%2Fchart%402.2.1&amp;amp;package=npm%2F%40webwriter%2Fchart%402.2.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 49] suspicious npm package: @vitrumui/react 2.2.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@vitrumui/react/2.2.2</link>
+      <guid isPermaLink="false">pkgwatch:npm/@vitrumui/react/2.2.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 49/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code decodes or unpacks a hidden payload and executes it. (in 22 files)&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@vitrumui/react/v/2.2.2"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40vitrumui%2Freact%402.2.2&amp;amp;package=npm%2F%40vitrumui%2Freact%402.2.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 16] suspicious npm package: @vgroup/dialbox 0.8.45</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@vgroup/dialbox/0.8.45</link>
+      <guid isPermaLink="false">pkgwatch:npm/@vgroup/dialbox/0.8.45</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 16/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character). (in 2 files)&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@vgroup/dialbox/v/0.8.45"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40vgroup%2Fdialbox%400.8.45&amp;amp;package=npm%2F%40vgroup%2Fdialbox%400.8.45"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 28] suspicious npm package: @vc-shell/framework 2.16.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@vc-shell/framework/2.16.2</link>
+      <guid isPermaLink="false">pkgwatch:npm/@vc-shell/framework/2.16.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 28/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains.&lt;/li&gt;&lt;li&gt;Missing or placeholder description, README.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@vc-shell/framework/v/2.16.2"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40vc-shell%2Fframework%402.16.2&amp;amp;package=npm%2F%40vc-shell%2Fframework%402.16.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious npm package: @promptshield-js/replay 0.1.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@promptshield-js/replay/0.1.0</link>
+      <guid isPermaLink="false">pkgwatch:npm/@promptshield-js/replay/0.1.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@promptshield-js/replay/v/0.1.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40promptshield-js%2Freplay%400.1.0&amp;amp;package=npm%2F%40promptshield-js%2Freplay%400.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious npm package: @promptshield-js/core 0.1.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@promptshield-js/core/0.1.0</link>
+      <guid isPermaLink="false">pkgwatch:npm/@promptshield-js/core/0.1.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@promptshield-js/core/v/0.1.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40promptshield-js%2Fcore%400.1.0&amp;amp;package=npm%2F%40promptshield-js%2Fcore%400.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious npm package: @ovyn/menu 1.1.7</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@ovyn/menu/1.1.7</link>
+      <guid isPermaLink="false">pkgwatch:npm/@ovyn/menu/1.1.7</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>name-manipulation</category>
+      <category>obfuscation</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Name resembles popular package '@oven': scope @ovyn imitates @oven.&lt;/li&gt;&lt;li&gt;Minified or single-line code inside an otherwise tiny package.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@ovyn/menu/v/1.1.7"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40ovyn%2Fmenu%401.1.7&amp;amp;package=npm%2F%40ovyn%2Fmenu%401.1.7"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 40] suspicious npm package: @ohos-ports/airbnb-node-memwatch 3.0.0-beta.1</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@ohos-ports/airbnb-node-memwatch/3.0.0-beta.1</link>
+      <guid isPermaLink="false">pkgwatch:npm/@ohos-ports/airbnb-node-memwatch/3.0.0-beta.1</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <description>&lt;p&gt;Risk score 40/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'install' script runs a shell, downloader or inline code at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@ohos-ports/airbnb-node-memwatch/v/3.0.0-beta.1"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40ohos-ports%2Fairbnb-node-memwatch%403.0.0-beta.1&amp;amp;package=npm%2F%40ohos-ports%2Fairbnb-node-memwatch%403.0.0-beta.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 20] suspicious npm package: @meistrari/chat-nuxt 4.16.0-rc.5</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@meistrari/chat-nuxt/4.16.0-rc.5</link>
+      <guid isPermaLink="false">pkgwatch:npm/@meistrari/chat-nuxt/4.16.0-rc.5</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs automatically at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder README, repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@meistrari/chat-nuxt/v/4.16.0-rc.5"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40meistrari%2Fchat-nuxt%404.16.0-rc.5&amp;amp;package=npm%2F%40meistrari%2Fchat-nuxt%404.16.0-rc.5"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious npm package: @litfamily/litopencode 1.0.67</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@litfamily/litopencode/1.0.67</link>
+      <guid isPermaLink="false">pkgwatch:npm/@litfamily/litopencode/1.0.67</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@litfamily/litopencode/v/1.0.67"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40litfamily%2Flitopencode%401.0.67&amp;amp;package=npm%2F%40litfamily%2Flitopencode%401.0.67"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious npm package: @litfamily/litmuse 0.1.29</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@litfamily/litmuse/0.1.29</link>
+      <guid isPermaLink="false">pkgwatch:npm/@litfamily/litmuse/0.1.29</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@litfamily/litmuse/v/0.1.29"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40litfamily%2Flitmuse%400.1.29&amp;amp;package=npm%2F%40litfamily%2Flitmuse%400.1.29"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious npm package: @litfamily/litgrok 1.0.55</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@litfamily/litgrok/1.0.55</link>
+      <guid isPermaLink="false">pkgwatch:npm/@litfamily/litgrok/1.0.55</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@litfamily/litgrok/v/1.0.55"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40litfamily%2Flitgrok%401.0.55&amp;amp;package=npm%2F%40litfamily%2Flitgrok%401.0.55"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 35] suspicious npm package: @litfamily/litgravity 0.1.28</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@litfamily/litgravity/0.1.28</link>
+      <guid isPermaLink="false">pkgwatch:npm/@litfamily/litgravity/0.1.28</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@litfamily/litgravity/v/0.1.28"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40litfamily%2Flitgravity%400.1.28&amp;amp;package=npm%2F%40litfamily%2Flitgravity%400.1.28"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 60] suspicious npm package: @litfamily/litcodex 1.0.60</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@litfamily/litcodex/1.0.60</link>
+      <guid isPermaLink="false">pkgwatch:npm/@litfamily/litcodex/1.0.60</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>npm-install-hook</category>
+      <description>&lt;p&gt;Risk score 60/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@litfamily/litcodex/v/1.0.60"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40litfamily%2Flitcodex%401.0.60&amp;amp;package=npm%2F%40litfamily%2Flitcodex%401.0.60"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 68] suspicious npm package: @litfamily/litclaude 1.0.80</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@litfamily/litclaude/1.0.80</link>
+      <guid isPermaLink="false">pkgwatch:npm/@litfamily/litclaude/1.0.80</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>npm-install-hook</category>
+      <category>obfuscation</category>
+      <description>&lt;p&gt;Risk score 68/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;li&gt;Long base64 or hex blob embedded in source code.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@litfamily/litclaude/v/1.0.80"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40litfamily%2Flitclaude%401.0.80&amp;amp;package=npm%2F%40litfamily%2Flitclaude%401.0.80"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 16] suspicious npm package: @ledgerhq/ledger-key-ring-protocol 1.3.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@ledgerhq/ledger-key-ring-protocol/1.3.0</link>
+      <guid isPermaLink="false">pkgwatch:npm/@ledgerhq/ledger-key-ring-protocol/1.3.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 16/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character).&lt;/li&gt;&lt;li&gt;Missing or placeholder README.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@ledgerhq/ledger-key-ring-protocol/v/1.3.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40ledgerhq%2Fledger-key-ring-protocol%401.3.0&amp;amp;package=npm%2F%40ledgerhq%2Fledger-key-ring-protocol%401.3.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 18] suspicious npm package: @ikas/storefront-config 6.1.0-beta.413</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@ikas/storefront-config/6.1.0-beta.413</link>
+      <guid isPermaLink="false">pkgwatch:npm/@ikas/storefront-config/6.1.0-beta.413</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>obfuscation</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 18/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Minified or single-line code inside an otherwise tiny package.&lt;/li&gt;&lt;li&gt;Missing or placeholder README, repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@ikas/storefront-config/v/6.1.0-beta.413"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40ikas%2Fstorefront-config%406.1.0-beta.413&amp;amp;package=npm%2F%40ikas%2Fstorefront-config%406.1.0-beta.413"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 29] suspicious npm package: @huayoung/huayoungtk-cli 1.1.7</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@huayoung/huayoungtk-cli/1.1.7</link>
+      <guid isPermaLink="false">pkgwatch:npm/@huayoung/huayoungtk-cli/1.1.7</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 29/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@huayoung/huayoungtk-cli/v/1.1.7"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40huayoung%2Fhuayoungtk-cli%401.1.7&amp;amp;package=npm%2F%40huayoung%2Fhuayoungtk-cli%401.1.7"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 25] suspicious npm package: @elaraai/e3-cli 1.0.122</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@elaraai/e3-cli/1.0.122</link>
+      <guid isPermaLink="false">pkgwatch:npm/@elaraai/e3-cli/1.0.122</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@elaraai/e3-cli/v/1.0.122"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40elaraai%2Fe3-cli%401.0.122&amp;amp;package=npm%2F%40elaraai%2Fe3-cli%401.0.122"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[MEDIUM 59] suspicious npm package: @devicecloud.dev/dcd 5.17.0-beta.2</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@devicecloud.dev/dcd/5.17.0-beta.2</link>
+      <guid isPermaLink="false">pkgwatch:npm/@devicecloud.dev/dcd/5.17.0-beta.2</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>binary-dropper</category>
+      <category>suspicious-endpoint</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 59/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;URL with a raw IP address instead of a hostname.&lt;/li&gt;&lt;li&gt;Missing or placeholder README.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@devicecloud.dev/dcd/v/5.17.0-beta.2"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40devicecloud.dev%2Fdcd%405.17.0-beta.2&amp;amp;package=npm%2F%40devicecloud.dev%2Fdcd%405.17.0-beta.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 25] suspicious npm package: @danielsimonjr/memoryjs 5.3.0</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@danielsimonjr/memoryjs/5.3.0</link>
+      <guid isPermaLink="false">pkgwatch:npm/@danielsimonjr/memoryjs/5.3.0</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@danielsimonjr/memoryjs/v/5.3.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40danielsimonjr%2Fmemoryjs%405.3.0&amp;amp;package=npm%2F%40danielsimonjr%2Fmemoryjs%405.3.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 25] suspicious npm package: @baozs/9router 0.5.123</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@baozs/9router/0.5.123</link>
+      <guid isPermaLink="false">pkgwatch:npm/@baozs/9router/0.5.123</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>npm-install-hook</category>
+      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@baozs/9router/v/0.5.123"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40baozs%2F9router%400.5.123&amp;amp;package=npm%2F%40baozs%2F9router%400.5.123"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[LOW 36] suspicious npm package: @azrico/azcli 1.6.37</title>
+      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@azrico/azcli/1.6.37</link>
+      <guid isPermaLink="false">pkgwatch:npm/@azrico/azcli/1.6.37</guid>
+      <pubDate>Sun, 06 Dec 2026 13:19:49 GMT</pubDate>
+      <category>suspicious-endpoint</category>
+      <category>obfuscation</category>
+      <category>sparse-metadata</category>
+      <description>&lt;p&gt;Risk score 36/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;URL with a raw IP address instead of a hostname.&lt;/li&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character).&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@azrico/azcli/v/1.6.37"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40azrico%2Fazcli%401.6.37&amp;amp;package=npm%2F%40azrico%2Fazcli%401.6.37"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[LOW 32] suspicious pypi package: xpoudy-free-tools 1.12.0</title>
       <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/xpoudy-free-tools/1.12.0</link>
@@ -110,773 +866,6 @@
       <category>obfuscation</category>
       <category>obfuscation</category>
       <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character). (in 4 files)&lt;/li&gt;&lt;li&gt;Long base64 or hex blob embedded in source code. (in 2 files)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/sphinx-typst-render/1.1.6/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fsphinx-typst-render%401.1.6&amp;amp;package=pypi%2Fsphinx-typst-render%401.1.6"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: slipwai 2.2.0.dev51</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/slipwai/2.2.0.dev51</link>
-      <guid isPermaLink="false">pkgwatch:pypi/slipwai/2.2.0.dev51</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/slipwai/2.2.0.dev51/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fslipwai%402.2.0.dev51&amp;amp;package=pypi%2Fslipwai%402.2.0.dev51"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 20] suspicious pypi package: sequence-ai 0.68.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/sequence-ai/0.68.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/sequence-ai/0.68.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>suspicious-endpoint</category>
-      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;URL with a raw IP address instead of a hostname.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/sequence-ai/0.68.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fsequence-ai%400.68.0&amp;amp;package=pypi%2Fsequence-ai%400.68.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: robot-gate 0.5.1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/robot-gate/0.5.1</link>
-      <guid isPermaLink="false">pkgwatch:pypi/robot-gate/0.5.1</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/robot-gate/0.5.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Frobot-gate%400.5.1&amp;amp;package=pypi%2Frobot-gate%400.5.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 20] suspicious pypi package: rite 0.3.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/rite/0.3.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/rite/0.3.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>suspicious-endpoint</category>
-      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;URL with a raw IP address instead of a hostname.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/rite/0.3.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Frite%400.3.0&amp;amp;package=pypi%2Frite%400.3.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: qlix 0.3.3</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/qlix/0.3.3</link>
-      <guid isPermaLink="false">pkgwatch:pypi/qlix/0.3.3</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'qwix'.&lt;/li&gt;&lt;li&gt;Name is 1 edit(s) from popular package 'qwix' (one character substituted).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/qlix/0.3.3/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fqlix%400.3.3&amp;amp;package=pypi%2Fqlix%400.3.3"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[HIGH 72] suspicious pypi package: progon 0.16.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/progon/0.16.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/progon/0.16.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 72/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'proglog'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'proglog' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/progon/0.16.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fprogon%400.16.0&amp;amp;package=pypi%2Fprogon%400.16.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: plural 0.31.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/plural/0.31.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/plural/0.31.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/plural/0.31.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fplural%400.31.0&amp;amp;package=pypi%2Fplural%400.31.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: op-mcp 1.0.2</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/op-mcp/1.0.2</link>
-      <guid isPermaLink="false">pkgwatch:pypi/op-mcp/1.0.2</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'ha-mcp'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'ha-mcp' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/op-mcp/1.0.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fop-mcp%401.0.2&amp;amp;package=pypi%2Fop-mcp%401.0.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 24] suspicious pypi package: nxopenkit 1.1.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/nxopenkit/1.1.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/nxopenkit/1.1.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 24/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/nxopenkit/1.1.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fnxopenkit%401.1.0&amp;amp;package=pypi%2Fnxopenkit%401.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: numtag 1.11.0a1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/numtag/1.11.0a1</link>
-      <guid isPermaLink="false">pkgwatch:pypi/numtag/1.11.0a1</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'numbagg'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'numbagg' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/numtag/1.11.0a1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fnumtag%401.11.0a1&amp;amp;package=pypi%2Fnumtag%401.11.0a1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: numtag 1.10.0a1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/numtag/1.10.0a1</link>
-      <guid isPermaLink="false">pkgwatch:pypi/numtag/1.10.0a1</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'numbagg'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'numbagg' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/numtag/1.10.0a1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fnumtag%401.10.0a1&amp;amp;package=pypi%2Fnumtag%401.10.0a1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: noah-code 4.1.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/noah-code/4.1.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/noah-code/4.1.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/noah-code/4.1.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fnoah-code%404.1.0&amp;amp;package=pypi%2Fnoah-code%404.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 20] suspicious pypi package: narwhal-inference 0.53.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/narwhal-inference/0.53.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/narwhal-inference/0.53.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>suspicious-endpoint</category>
-      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;URL with a raw IP address instead of a hostname.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/narwhal-inference/0.53.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fnarwhal-inference%400.53.0&amp;amp;package=pypi%2Fnarwhal-inference%400.53.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 47] suspicious pypi package: marin-iris 0.2.425.dev47404867136</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/marin-iris/0.2.425.dev47404867136</link>
-      <guid isPermaLink="false">pkgwatch:pypi/marin-iris/0.2.425.dev47404867136</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 47/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder description, README, repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/marin-iris/0.2.425.dev47404867136/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fmarin-iris%400.2.425.dev47404867136&amp;amp;package=pypi%2Fmarin-iris%400.2.425.dev47404867136"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 16] suspicious pypi package: hoshimi 0.6.33</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/hoshimi/0.6.33</link>
-      <guid isPermaLink="false">pkgwatch:pypi/hoshimi/0.6.33</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 16/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character). (in 2 files)&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/hoshimi/0.6.33/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fhoshimi%400.6.33&amp;amp;package=pypi%2Fhoshimi%400.6.33"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 30] suspicious pypi package: hermes-life-os 1.60.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/hermes-life-os/1.60.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/hermes-life-os/1.60.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>suspicious-endpoint</category>
-      <description>&lt;p&gt;Risk score 30/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hardcoded ngrok tunnel in package code.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/hermes-life-os/1.60.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fhermes-life-os%401.60.0&amp;amp;package=pypi%2Fhermes-life-os%401.60.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 30] suspicious pypi package: hermes-life-os 1.59.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/hermes-life-os/1.59.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/hermes-life-os/1.59.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>suspicious-endpoint</category>
-      <description>&lt;p&gt;Risk score 30/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hardcoded ngrok tunnel in package code.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/hermes-life-os/1.59.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fhermes-life-os%401.59.0&amp;amp;package=pypi%2Fhermes-life-os%401.59.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 39] suspicious pypi package: gsctl 0.31.0a20261204</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/gsctl/0.31.0a20261204</link>
-      <guid isPermaLink="false">pkgwatch:pypi/gsctl/0.31.0a20261204</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 39/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/gsctl/0.31.0a20261204/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fgsctl%400.31.0a20261204&amp;amp;package=pypi%2Fgsctl%400.31.0a20261204"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: gravi-cli 0.42.2</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/gravi-cli/0.42.2</link>
-      <guid isPermaLink="false">pkgwatch:pypi/gravi-cli/0.42.2</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/gravi-cli/0.42.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fgravi-cli%400.42.2&amp;amp;package=pypi%2Fgravi-cli%400.42.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 44] suspicious pypi package: goaly-looper 0.1.0b8</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/goaly-looper/0.1.0b8</link>
-      <guid isPermaLink="false">pkgwatch:pypi/goaly-looper/0.1.0b8</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 44/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/goaly-looper/0.1.0b8/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fgoaly-looper%400.1.0b8&amp;amp;package=pypi%2Fgoaly-looper%400.1.0b8"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 25] suspicious pypi package: foundry-core 0.1.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/foundry-core/0.1.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/foundry-core/0.1.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>python-install-code</category>
-      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py subprocess.check_call() starts a process at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/foundry-core/0.1.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Ffoundry-core%400.1.0&amp;amp;package=pypi%2Ffoundry-core%400.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 57] suspicious pypi package: fabricdb 0.3.1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/fabricdb/0.3.1</link>
-      <guid isPermaLink="false">pkgwatch:pypi/fabricdb/0.3.1</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>repo-impersonation</category>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 57/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Repository URL points at a repo named 'fabric', matching popular package 'fabric' rather than this package.&lt;/li&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'fabric'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'fabric' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/fabricdb/0.3.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Ffabricdb%400.3.1&amp;amp;package=pypi%2Ffabricdb%400.3.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: evo-ak 0.79.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/evo-ak/0.79.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/evo-ak/0.79.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/evo-ak/0.79.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fevo-ak%400.79.0&amp;amp;package=pypi%2Fevo-ak%400.79.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: ekos-notifier 0.3.3</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/ekos-notifier/0.3.3</link>
-      <guid isPermaLink="false">pkgwatch:pypi/ekos-notifier/0.3.3</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/ekos-notifier/0.3.3/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fekos-notifier%400.3.3&amp;amp;package=pypi%2Fekos-notifier%400.3.3"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: easycd 0.1.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/easycd/0.1.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/easycd/0.1.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'easyocr'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'easyocr' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/easycd/0.1.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Feasycd%400.1.0&amp;amp;package=pypi%2Feasycd%400.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: dayfile 0.3.5</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/dayfile/0.3.5</link>
-      <guid isPermaLink="false">pkgwatch:pypi/dayfile/0.3.5</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'harfile'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'harfile' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/dayfile/0.3.5/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fdayfile%400.3.5&amp;amp;package=pypi%2Fdayfile%400.3.5"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: dayfile 0.3.4</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/dayfile/0.3.4</link>
-      <guid isPermaLink="false">pkgwatch:pypi/dayfile/0.3.4</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'harfile'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'harfile' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/dayfile/0.3.4/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fdayfile%400.3.4&amp;amp;package=pypi%2Fdayfile%400.3.4"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 16] suspicious pypi package: dagster-fivetran 0.29.32</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/dagster-fivetran/0.29.32</link>
-      <guid isPermaLink="false">pkgwatch:pypi/dagster-fivetran/0.29.32</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 16/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character).&lt;/li&gt;&lt;li&gt;Missing or placeholder README.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/dagster-fivetran/0.29.32/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fdagster-fivetran%400.29.32&amp;amp;package=pypi%2Fdagster-fivetran%400.29.32"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: coduck 1.3.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/coduck/1.3.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/coduck/1.3.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/coduck/1.3.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fcoduck%401.3.0&amp;amp;package=pypi%2Fcoduck%401.3.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: coalns 0.3.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/coalns/0.3.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/coalns/0.3.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'koalas'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'koalas' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/coalns/0.3.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fcoalns%400.3.0&amp;amp;package=pypi%2Fcoalns%400.3.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[HIGH 100] suspicious pypi package: cmux-cockpit 4.13.4</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/cmux-cockpit/4.13.4</link>
-      <guid isPermaLink="false">pkgwatch:pypi/cmux-cockpit/4.13.4</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>unsafe-archive</category>
-      <category>binary-dropper</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 100/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Archive contains absolute or parent-directory paths and was not unpacked.&lt;/li&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder README, repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/cmux-cockpit/4.13.4/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fcmux-cockpit%404.13.4&amp;amp;package=pypi%2Fcmux-cockpit%404.13.4"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 36] suspicious pypi package: clont 0.5.8</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/clont/0.5.8</link>
-      <guid isPermaLink="false">pkgwatch:pypi/clont/0.5.8</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>suspicious-endpoint</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 36/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Hardcoded Discord webhook in package code.&lt;/li&gt;&lt;li&gt;Name is 1 edit(s) from popular package 'clint' (one character substituted).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/clont/0.5.8/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fclont%400.5.8&amp;amp;package=pypi%2Fclont%400.5.8"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: clap-compiler 0.96.2</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/clap-compiler/0.96.2</link>
-      <guid isPermaLink="false">pkgwatch:pypi/clap-compiler/0.96.2</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/clap-compiler/0.96.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fclap-compiler%400.96.2&amp;amp;package=pypi%2Fclap-compiler%400.96.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: clap-compiler 0.96.1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/clap-compiler/0.96.1</link>
-      <guid isPermaLink="false">pkgwatch:pypi/clap-compiler/0.96.1</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/clap-compiler/0.96.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fclap-compiler%400.96.1&amp;amp;package=pypi%2Fclap-compiler%400.96.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: clap-compiler 0.96.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/clap-compiler/0.96.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/clap-compiler/0.96.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/clap-compiler/0.96.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fclap-compiler%400.96.0&amp;amp;package=pypi%2Fclap-compiler%400.96.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[HIGH 75] suspicious pypi package: chiefofstaff 0.1.67</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/chiefofstaff/0.1.67</link>
-      <guid isPermaLink="false">pkgwatch:pypi/chiefofstaff/0.1.67</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 75/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/chiefofstaff/0.1.67/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fchiefofstaff%400.1.67&amp;amp;package=pypi%2Fchiefofstaff%400.1.67"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 44] suspicious pypi package: cdk-factory 1.16.2</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/cdk-factory/1.16.2</link>
-      <guid isPermaLink="false">pkgwatch:pypi/cdk-factory/1.16.2</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 44/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/cdk-factory/1.16.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fcdk-factory%401.16.2&amp;amp;package=pypi%2Fcdk-factory%401.16.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 33] suspicious pypi package: bujang 0.1.21</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/bujang/0.1.21</link>
-      <guid isPermaLink="false">pkgwatch:pypi/bujang/0.1.21</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>python-install-code</category>
-      <category>obfuscation</category>
-      <description>&lt;p&gt;Risk score 33/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py subprocess.run() starts a process at install time.&lt;/li&gt;&lt;li&gt;Long base64 or hex blob embedded in source code. (in 2 files)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/bujang/0.1.21/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fbujang%400.1.21&amp;amp;package=pypi%2Fbujang%400.1.21"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[HIGH 70] suspicious pypi package: axor-wrap 0.5.9</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/axor-wrap/0.5.9</link>
-      <guid isPermaLink="false">pkgwatch:pypi/axor-wrap/0.5.9</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>exfiltration</category>
-      <description>&lt;p&gt;Risk score 70/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Code serialises the whole process environment in a file that makes network calls.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/axor-wrap/0.5.9/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Faxor-wrap%400.5.9&amp;amp;package=pypi%2Faxor-wrap%400.5.9"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: axor-backend 0.7.26</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/axor-backend/0.7.26</link>
-      <guid isPermaLink="false">pkgwatch:pypi/axor-backend/0.7.26</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/axor-backend/0.7.26/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Faxor-backend%400.7.26&amp;amp;package=pypi%2Faxor-backend%400.7.26"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 20] suspicious pypi package: aimarket-hub 3.22.8</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/aimarket-hub/3.22.8</link>
-      <guid isPermaLink="false">pkgwatch:pypi/aimarket-hub/3.22.8</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>suspicious-endpoint</category>
-      <description>&lt;p&gt;Risk score 20/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;URL with a raw IP address instead of a hostname.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/aimarket-hub/3.22.8/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Faimarket-hub%403.22.8&amp;amp;package=pypi%2Faimarket-hub%403.22.8"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 34] suspicious pypi package: OpenMiChroM 2.0.0rc2</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/OpenMiChroM/2.0.0rc2</link>
-      <guid isPermaLink="false">pkgwatch:pypi/OpenMiChroM/2.0.0rc2</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>python-install-code</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 34/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py exec() runs dynamically built code at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/OpenMiChroM/2.0.0rc2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2FOpenMiChroM%402.0.0rc2&amp;amp;package=pypi%2FOpenMiChroM%402.0.0rc2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 34] suspicious pypi package: OpenMiChroM 2.0.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/OpenMiChroM/2.0.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/OpenMiChroM/2.0.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>python-install-code</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 34/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py exec() runs dynamically built code at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/OpenMiChroM/2.0.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2FOpenMiChroM%402.0.0&amp;amp;package=pypi%2FOpenMiChroM%402.0.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: 100xprompt 0.1.180</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/100xprompt/0.1.180</link>
-      <guid isPermaLink="false">pkgwatch:pypi/100xprompt/0.1.180</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/100xprompt/0.1.180/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2F100xprompt%400.1.180&amp;amp;package=pypi%2F100xprompt%400.1.180"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 37] suspicious npm package: vue-go-tsc 0.3.11</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/vue-go-tsc/0.3.11</link>
-      <guid isPermaLink="false">pkgwatch:npm/vue-go-tsc/0.3.11</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>npm-install-hook</category>
-      <category>obfuscation</category>
-      <description>&lt;p&gt;Risk score 37/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/vue-go-tsc/v/0.3.11"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fvue-go-tsc%400.3.11&amp;amp;package=npm%2Fvue-go-tsc%400.3.11"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 24] suspicious npm package: nsc-react-mobile-component 1.0.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/nsc-react-mobile-component/1.0.0</link>
-      <guid isPermaLink="false">pkgwatch:npm/nsc-react-mobile-component/1.0.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 24/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/nsc-react-mobile-component/v/1.0.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fnsc-react-mobile-component%401.0.0&amp;amp;package=npm%2Fnsc-react-mobile-component%401.0.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious npm package: mthds 0.39.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/mthds/0.39.0</link>
-      <guid isPermaLink="false">pkgwatch:npm/mthds/0.39.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/mthds/v/0.39.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fmthds%400.39.0&amp;amp;package=npm%2Fmthds%400.39.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 40] suspicious npm package: mosaic-headless 1.49.3</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/mosaic-headless/1.49.3</link>
-      <guid isPermaLink="false">pkgwatch:npm/mosaic-headless/1.49.3</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <description>&lt;p&gt;Risk score 40/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/mosaic-headless/v/1.49.3"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fmosaic-headless%401.49.3&amp;amp;package=npm%2Fmosaic-headless%401.49.3"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 25] suspicious npm package: electerm 6.2.8</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/electerm/6.2.8</link>
-      <guid isPermaLink="false">pkgwatch:npm/electerm/6.2.8</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>npm-install-hook</category>
-      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/electerm/v/6.2.8"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Felecterm%406.2.8&amp;amp;package=npm%2Felecterm%406.2.8"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[HIGH 84] suspicious npm package: dudu-converter-cli 1.3.2</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/dudu-converter-cli/1.3.2</link>
-      <guid isPermaLink="false">pkgwatch:npm/dudu-converter-cli/1.3.2</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>binary-dropper</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 84/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code decodes or unpacks a hidden payload and executes it.&lt;/li&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/dudu-converter-cli/v/1.3.2"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fdudu-converter-cli%401.3.2&amp;amp;package=npm%2Fdudu-converter-cli%401.3.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 60] suspicious npm package: dsh-zterm 0.3.1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/dsh-zterm/0.3.1</link>
-      <guid isPermaLink="false">pkgwatch:npm/dsh-zterm/0.3.1</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>obfuscation</category>
-      <description>&lt;p&gt;Risk score 60/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Strings are assembled from long character-code chains.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/dsh-zterm/v/0.3.1"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fdsh-zterm%400.3.1&amp;amp;package=npm%2Fdsh-zterm%400.3.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious npm package: arsenal-tui 0.7.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/arsenal-tui/0.7.0</link>
-      <guid isPermaLink="false">pkgwatch:npm/arsenal-tui/0.7.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/arsenal-tui/v/0.7.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Farsenal-tui%400.7.0&amp;amp;package=npm%2Farsenal-tui%400.7.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious npm package: apcore-surfaces 0.1.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/apcore-surfaces/0.1.0</link>
-      <guid isPermaLink="false">pkgwatch:npm/apcore-surfaces/0.1.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/apcore-surfaces/v/0.1.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2Fapcore-surfaces%400.1.0&amp;amp;package=npm%2Fapcore-surfaces%400.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 48] suspicious npm package: @volcengine/veplayer 1.20.1-rc.11</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@volcengine/veplayer/1.20.1-rc.11</link>
-      <guid isPermaLink="false">pkgwatch:npm/@volcengine/veplayer/1.20.1-rc.11</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>obfuscation</category>
-      <category>sparse-metadata</category>
-      <category>obfuscation</category>
-      <description>&lt;p&gt;Risk score 48/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains. (in 2 files)&lt;/li&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character). (in 2 files)&lt;/li&gt;&lt;li&gt;Missing or placeholder README, repository URL.&lt;/li&gt;&lt;li&gt;Long base64 or hex blob embedded in source code. (in 2 files)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@volcengine/veplayer/v/1.20.1-rc.11"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40volcengine%2Fveplayer%401.20.1-rc.11&amp;amp;package=npm%2F%40volcengine%2Fveplayer%401.20.1-rc.11"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 39] suspicious npm package: @vibeapi/cli 0.0.214</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@vibeapi/cli/0.0.214</link>
-      <guid isPermaLink="false">pkgwatch:npm/@vibeapi/cli/0.0.214</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 39/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@vibeapi/cli/v/0.0.214"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40vibeapi%2Fcli%400.0.214&amp;amp;package=npm%2F%40vibeapi%2Fcli%400.0.214"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 39] suspicious npm package: @vibeapi/api-helper 0.0.214</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@vibeapi/api-helper/0.0.214</link>
-      <guid isPermaLink="false">pkgwatch:npm/@vibeapi/api-helper/0.0.214</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 39/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@vibeapi/api-helper/v/0.0.214"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40vibeapi%2Fapi-helper%400.0.214&amp;amp;package=npm%2F%40vibeapi%2Fapi-helper%400.0.214"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 24] suspicious npm package: @unocss/language-server 66.13.1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@unocss/language-server/66.13.1</link>
-      <guid isPermaLink="false">pkgwatch:npm/@unocss/language-server/66.13.1</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 24/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains.&lt;/li&gt;&lt;li&gt;Missing or placeholder README.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@unocss/language-server/v/66.13.1"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40unocss%2Flanguage-server%4066.13.1&amp;amp;package=npm%2F%40unocss%2Flanguage-server%4066.13.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 16] suspicious npm package: @theoremjs/studio 0.3.5-next.1083.gf21b2d7</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@theoremjs/studio/0.3.5-next.1083.gf21b2d7</link>
-      <guid isPermaLink="false">pkgwatch:npm/@theoremjs/studio/0.3.5-next.1083.gf21b2d7</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 16/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character). (in 4 files)&lt;/li&gt;&lt;li&gt;Missing or placeholder README.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@theoremjs/studio/v/0.3.5-next.1083.gf21b2d7"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40theoremjs%2Fstudio%400.3.5-next.1083.gf21b2d7&amp;amp;package=npm%2F%40theoremjs%2Fstudio%400.3.5-next.1083.gf21b2d7"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 40] suspicious npm package: @sortlist/cli 0.76.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@sortlist/cli/0.76.0</link>
-      <guid isPermaLink="false">pkgwatch:npm/@sortlist/cli/0.76.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <description>&lt;p&gt;Risk score 40/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@sortlist/cli/v/0.76.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40sortlist%2Fcli%400.76.0&amp;amp;package=npm%2F%40sortlist%2Fcli%400.76.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 25] suspicious npm package: @softure-ai/skills 0.44.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@softure-ai/skills/0.44.0</link>
-      <guid isPermaLink="false">pkgwatch:npm/@softure-ai/skills/0.44.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>npm-install-hook</category>
-      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@softure-ai/skills/v/0.44.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40softure-ai%2Fskills%400.44.0&amp;amp;package=npm%2F%40softure-ai%2Fskills%400.44.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 25] suspicious npm package: @smitag/angular-shared-ui 22.1.7</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@smitag/angular-shared-ui/22.1.7</link>
-      <guid isPermaLink="false">pkgwatch:npm/@smitag/angular-shared-ui/22.1.7</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>npm-install-hook</category>
-      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@smitag/angular-shared-ui/v/22.1.7"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40smitag%2Fangular-shared-ui%4022.1.7&amp;amp;package=npm%2F%40smitag%2Fangular-shared-ui%4022.1.7"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious npm package: @sageox/attest 0.1.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@sageox/attest/0.1.0</link>
-      <guid isPermaLink="false">pkgwatch:npm/@sageox/attest/0.1.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@sageox/attest/v/0.1.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40sageox%2Fattest%400.1.0&amp;amp;package=npm%2F%40sageox%2Fattest%400.1.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 44] suspicious npm package: @prisma/cli 8.0.0-rc.40</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@prisma/cli/8.0.0-rc.40</link>
-      <guid isPermaLink="false">pkgwatch:npm/@prisma/cli/8.0.0-rc.40</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 44/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Missing or placeholder README.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@prisma/cli/v/8.0.0-rc.40"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40prisma%2Fcli%408.0.0-rc.40&amp;amp;package=npm%2F%40prisma%2Fcli%408.0.0-rc.40"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious npm package: @openaudit/cli 0.6.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@openaudit/cli/0.6.0</link>
-      <guid isPermaLink="false">pkgwatch:npm/@openaudit/cli/0.6.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@openaudit/cli/v/0.6.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40openaudit%2Fcli%400.6.0&amp;amp;package=npm%2F%40openaudit%2Fcli%400.6.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious npm package: @mearl/plugin-qoder 3.4.5</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@mearl/plugin-qoder/3.4.5</link>
-      <guid isPermaLink="false">pkgwatch:npm/@mearl/plugin-qoder/3.4.5</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@mearl/plugin-qoder/v/3.4.5"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40mearl%2Fplugin-qoder%403.4.5&amp;amp;package=npm%2F%40mearl%2Fplugin-qoder%403.4.5"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 24] suspicious npm package: @longgeo/vae-map-plus 1.0.2</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@longgeo/vae-map-plus/1.0.2</link>
-      <guid isPermaLink="false">pkgwatch:npm/@longgeo/vae-map-plus/1.0.2</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 24/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@longgeo/vae-map-plus/v/1.0.2"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40longgeo%2Fvae-map-plus%401.0.2&amp;amp;package=npm%2F%40longgeo%2Fvae-map-plus%401.0.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 40] suspicious npm package: @imdeadpool/guardex 8.4.51</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@imdeadpool/guardex/8.4.51</link>
-      <guid isPermaLink="false">pkgwatch:npm/@imdeadpool/guardex/8.4.51</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>npm-install-hook</category>
-      <description>&lt;p&gt;Risk score 40/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a shell, downloader or inline code at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@imdeadpool/guardex/v/8.4.51"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40imdeadpool%2Fguardex%408.4.51&amp;amp;package=npm%2F%40imdeadpool%2Fguardex%408.4.51"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 24] suspicious npm package: @hjxarthuratlas/claw-notify 2.0.3</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@hjxarthuratlas/claw-notify/2.0.3</link>
-      <guid isPermaLink="false">pkgwatch:npm/@hjxarthuratlas/claw-notify/2.0.3</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>binary-dropper</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 24/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Compiled executable or library in a package that is not declared as native.&lt;/li&gt;&lt;li&gt;Missing or placeholder README.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@hjxarthuratlas/claw-notify/v/2.0.3"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40hjxarthuratlas%2Fclaw-notify%402.0.3&amp;amp;package=npm%2F%40hjxarthuratlas%2Fclaw-notify%402.0.3"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 29] suspicious npm package: @globalpayments-private/uds-telemetry-install-ledgers 0.0.1-beta.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@globalpayments-private/uds-telemetry-install-ledgers/0.0.1-beta.0</link>
-      <guid isPermaLink="false">pkgwatch:npm/@globalpayments-private/uds-telemetry-install-ledgers/0.0.1-beta.0</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>npm-install-hook</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 29/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@globalpayments-private/uds-telemetry-install-ledgers/v/0.0.1-beta.0"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40globalpayments-private%2Fuds-telemetry-install-ledgers%400.0.1-beta.0&amp;amp;package=npm%2F%40globalpayments-private%2Fuds-telemetry-install-ledgers%400.0.1-beta.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 34] suspicious npm package: @designsystem-se/af 42.1.1-beta.1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@designsystem-se/af/42.1.1-beta.1</link>
-      <guid isPermaLink="false">pkgwatch:npm/@designsystem-se/af/42.1.1-beta.1</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 34/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code serialises the whole process environment in a file that makes network calls.&lt;/li&gt;&lt;li&gt;Missing or placeholder README.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@designsystem-se/af/v/42.1.1-beta.1"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40designsystem-se%2Faf%4042.1.1-beta.1&amp;amp;package=npm%2F%40designsystem-se%2Faf%4042.1.1-beta.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 48] suspicious npm package: @byteplus/veplayer 1.20.1-rc.11</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@byteplus/veplayer/1.20.1-rc.11</link>
-      <guid isPermaLink="false">pkgwatch:npm/@byteplus/veplayer/1.20.1-rc.11</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>obfuscation</category>
-      <category>sparse-metadata</category>
-      <category>obfuscation</category>
-      <description>&lt;p&gt;Risk score 48/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Strings are assembled from long character-code chains. (in 2 files)&lt;/li&gt;&lt;li&gt;Long high-entropy string literal (entropy above 5.0 bits per character). (in 2 files)&lt;/li&gt;&lt;li&gt;Missing or placeholder README, repository URL.&lt;/li&gt;&lt;li&gt;Long base64 or hex blob embedded in source code. (in 2 files)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@byteplus/veplayer/v/1.20.1-rc.11"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40byteplus%2Fveplayer%401.20.1-rc.11&amp;amp;package=npm%2F%40byteplus%2Fveplayer%401.20.1-rc.11"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 29] suspicious npm package: @boxes-dev/dvb 1.0.1143</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@boxes-dev/dvb/1.0.1143</link>
-      <guid isPermaLink="false">pkgwatch:npm/@boxes-dev/dvb/1.0.1143</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>npm-install-hook</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 29/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@boxes-dev/dvb/v/1.0.1143"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40boxes-dev%2Fdvb%401.0.1143&amp;amp;package=npm%2F%40boxes-dev%2Fdvb%401.0.1143"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 29] suspicious npm package: @boxes-dev/cli 1.0.1143</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/npm/@boxes-dev/cli/1.0.1143</link>
-      <guid isPermaLink="false">pkgwatch:npm/@boxes-dev/cli/1.0.1143</guid>
-      <pubDate>Sun, 06 Dec 2026 03:53:36 GMT</pubDate>
-      <category>npm-install-hook</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 29/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;'postinstall' script runs a bundled JavaScript file at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://www.npmjs.com/package/@boxes-dev/cli/v/1.0.1143"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20npm%2F%40boxes-dev%2Fcli%401.0.1143&amp;amp;package=npm%2F%40boxes-dev%2Fcli%401.0.1143"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[HIGH 76] suspicious pypi package: workbox 0.7.2</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/workbox/0.7.2</link>
-      <guid isPermaLink="false">pkgwatch:pypi/workbox/0.7.2</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 76/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'workos'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'workos' (two edits apart).&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/workbox/0.7.2/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fworkbox%400.7.2&amp;amp;package=pypi%2Fworkbox%400.7.2"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: whole-body-compute 0.1.15</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/whole-body-compute/0.1.15</link>
-      <guid isPermaLink="false">pkgwatch:pypi/whole-body-compute/0.1.15</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/whole-body-compute/0.1.15/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fwhole-body-compute%400.1.15&amp;amp;package=pypi%2Fwhole-body-compute%400.1.15"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: walls 0.2.6</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/walls/0.2.6</link>
-      <guid isPermaLink="false">pkgwatch:pypi/walls/0.2.6</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/walls/0.2.6/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fwalls%400.2.6&amp;amp;package=pypi%2Fwalls%400.2.6"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: walls 0.2.5</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/walls/0.2.5</link>
-      <guid isPermaLink="false">pkgwatch:pypi/walls/0.2.5</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/walls/0.2.5/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fwalls%400.2.5&amp;amp;package=pypi%2Fwalls%400.2.5"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[MEDIUM 48] suspicious pypi package: walkthebeat 0.5.1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/walkthebeat/0.5.1</link>
-      <guid isPermaLink="false">pkgwatch:pypi/walkthebeat/0.5.1</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 48/100 (medium).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Missing or placeholder README, repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/walkthebeat/0.5.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fwalkthebeat%400.5.1&amp;amp;package=pypi%2Fwalkthebeat%400.5.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: ultralytics 8.4.227</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/ultralytics/8.4.227</link>
-      <guid isPermaLink="false">pkgwatch:pypi/ultralytics/8.4.227</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/ultralytics/8.4.227/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fultralytics%408.4.227&amp;amp;package=pypi%2Fultralytics%408.4.227"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 35] suspicious pypi package: ultralytics-opencv-headless 8.4.227</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/ultralytics-opencv-headless/8.4.227</link>
-      <guid isPermaLink="false">pkgwatch:pypi/ultralytics-opencv-headless/8.4.227</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>binary-dropper</category>
-      <description>&lt;p&gt;Risk score 35/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/ultralytics-opencv-headless/8.4.227/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fultralytics-opencv-headless%408.4.227&amp;amp;package=pypi%2Fultralytics-opencv-headless%408.4.227"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 25] suspicious pypi package: tenzir 7.0.0rc12</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/tenzir/7.0.0rc12</link>
-      <guid isPermaLink="false">pkgwatch:pypi/tenzir/7.0.0rc12</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>python-install-code</category>
-      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py subprocess.run() starts a process at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/tenzir/7.0.0rc12/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Ftenzir%407.0.0rc12&amp;amp;package=pypi%2Ftenzir%407.0.0rc12"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 29] suspicious pypi package: tenzir-platform-cli 7.0.0rc12</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/tenzir-platform-cli/7.0.0rc12</link>
-      <guid isPermaLink="false">pkgwatch:pypi/tenzir-platform-cli/7.0.0rc12</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>python-install-code</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 29/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py subprocess.run() starts a process at install time.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/tenzir-platform-cli/7.0.0rc12/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Ftenzir-platform-cli%407.0.0rc12&amp;amp;package=pypi%2Ftenzir-platform-cli%407.0.0rc12"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[HIGH 84] suspicious pypi package: stacktrace-cli 0.33.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/stacktrace-cli/0.33.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/stacktrace-cli/0.33.0</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>exfiltration</category>
-      <category>unsafe-archive</category>
-      <category>sparse-metadata</category>
-      <description>&lt;p&gt;Risk score 84/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code reads credential, browser, chat-token or wallet files and also makes network calls in the same file.&lt;/li&gt;&lt;li&gt;Archive contains absolute or parent-directory paths and was not unpacked.&lt;/li&gt;&lt;li&gt;Missing or placeholder repository URL.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/stacktrace-cli/0.33.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fstacktrace-cli%400.33.0&amp;amp;package=pypi%2Fstacktrace-cli%400.33.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: stackir 0.3.0</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/stackir/0.3.0</link>
-      <guid isPermaLink="false">pkgwatch:pypi/stackir/0.3.0</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'slacker'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'slacker' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/stackir/0.3.0/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fstackir%400.3.0&amp;amp;package=pypi%2Fstackir%400.3.0"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 25] suspicious pypi package: rotki-pysqlcipher3 2026.12.1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/rotki-pysqlcipher3/2026.12.1</link>
-      <guid isPermaLink="false">pkgwatch:pypi/rotki-pysqlcipher3/2026.12.1</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>python-install-code</category>
-      <description>&lt;p&gt;Risk score 25/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py subprocess.run() starts a process at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/rotki-pysqlcipher3/2026.12.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Frotki-pysqlcipher3%402026.12.1&amp;amp;package=pypi%2Frotki-pysqlcipher3%402026.12.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 32] suspicious pypi package: riagraph 0.44.1</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/riagraph/0.44.1</link>
-      <guid isPermaLink="false">pkgwatch:pypi/riagraph/0.44.1</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>new-publisher-similar-name</category>
-      <category>typosquat</category>
-      <description>&lt;p&gt;Risk score 32/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Recently created package from a publisher with little history, with a name similar to popular package 'igraph'.&lt;/li&gt;&lt;li&gt;Name is 2 edit(s) from popular package 'igraph' (two edits apart).&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/riagraph/0.44.1/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Friagraph%400.44.1&amp;amp;package=pypi%2Friagraph%400.44.1"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[HIGH 100] suspicious pypi package: rhodawk-bounty-hunter 2.3.3</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/rhodawk-bounty-hunter/2.3.3</link>
-      <guid isPermaLink="false">pkgwatch:pypi/rhodawk-bounty-hunter/2.3.3</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>obfuscation</category>
-      <category>binary-dropper</category>
-      <category>exfiltration</category>
-      <category>suspicious-endpoint</category>
-      <category>suspicious-endpoint</category>
-      <description>&lt;p&gt;Risk score 100/100 (high).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Code decodes or unpacks a hidden payload and executes it.&lt;/li&gt;&lt;li&gt;Code downloads a file and then executes it or marks it executable.&lt;/li&gt;&lt;li&gt;Code serialises the whole process environment in a file that makes network calls.&lt;/li&gt;&lt;li&gt;Hardcoded out-of-band interaction host in package code.&lt;/li&gt;&lt;li&gt;URL with a raw IP address instead of a hostname.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/rhodawk-bounty-hunter/2.3.3/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Frhodawk-bounty-hunter%402.3.3&amp;amp;package=pypi%2Frhodawk-bounty-hunter%402.3.3"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[LOW 30] suspicious pypi package: responsibleai-vision 0.3.9</title>
-      <link>https://abidranesh.github.io/typosquat_-_mal_package_tracker/#/pypi/responsibleai-vision/0.3.9</link>
-      <guid isPermaLink="false">pkgwatch:pypi/responsibleai-vision/0.3.9</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:05 GMT</pubDate>
-      <category>python-install-code</category>
-      <description>&lt;p&gt;Risk score 30/100 (low).&lt;/p&gt;&lt;ul&gt;&lt;li&gt;setup.py exec() runs dynamically built code at install time.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://pypi.org/project/responsibleai-vision/0.3.9/"&gt;Registry page&lt;/a&gt; · &lt;a href="https://github.com/abidranesh/typosquat_-_mal_package_tracker/issues/new?template=false-positive.yml&amp;amp;labels=false-positive&amp;amp;title=False%20positive%3A%20pypi%2Fresponsibleai-vision%400.3.9&amp;amp;package=pypi%2Fresponsibleai-vision%400.3.9"&gt;Report a false positive&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
