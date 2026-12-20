@@ -1,18 +1,18 @@
 {
- "duration_seconds": 556.9,
- "flagged": 102,
- "last_success": "2026-12-20T01:51:21Z",
+ "duration_seconds": 494.8,
+ "flagged": 142,
+ "last_success": "2026-12-20T07:58:41Z",
  "package_errors": 0,
- "scanned": 1965,
+ "scanned": 1961,
  "skipped": {
   "already-scanned": 1,
-  "gone": 2,
-  "metadata-too-large": 1,
-  "no-recent-version": 19
+  "gone": 3,
+  "no-files": 3,
+  "no-recent-version": 30
  },
  "status": "ok",
  "warnings": [
-  "npm backlog of 408892 sequences exceeded the limit; skipped ahead",
-  "PyPI backlog of 60660 serials exceeded the limit; skipped ahead"
+  "npm backlog of 427219 sequences exceeded the limit; skipped ahead",
+  "PyPI backlog of 65038 serials exceeded the limit; skipped ahead"
  ]
 }
